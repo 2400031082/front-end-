@@ -1,0 +1,64 @@
+.schedule-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.schedule-card {
+  display: flex;
+  padding: 1.5rem;
+  gap: 2rem;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.schedule-card:hover {
+  transform: translateX(10px);
+  border-color: rgba(59, 130, 246, 0.5);
+}
+
+.time-col {
+  min-width: 120px;
+  border-right: 2px dashed rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+}
+
+.time-text {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--accent-primary);
+}
+
+.content-col {
+  flex-grow: 1;
+}
+
+.session-badges {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.track-tag {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.session-title {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.speaker-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
